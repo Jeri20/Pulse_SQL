@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pulse: what's everyone into?</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main>
+  <section id="overview" class="intro">
+    <h1>What is everyone obsessed with?</h1>
+    <p class="scribble">games, films, shows and songs.<br>pick your poison ↓</p>
+  </section>
+
+  <div class="ticker" aria-hidden="true"><div>
+    <span>now loading: Steam players ★ TMDB movies ★ TMDB shows ★ Spotify charts ★ </span>
+    <span>now loading: Steam players ★ TMDB movies ★ TMDB shows ★ Spotify charts ★ </span>
+  </div></div>
+
+  <div class="shelf">
+    <a href="gaming/index.html" id="gaming" class="thing cartridge">
+      <div class="label">
+        <h2>Games</h2>
+        <p>What people are actually playing, not just buying.</p>
+      </div>
+      <p class="count"><b>—</b> games tracked via Steam</p>
+    </a>
+
+    <a href="movies/index.html" id="movies" class="thing ticket">
+      <h2>Movies</h2>
+      <p>The films people suddenly care about.</p>
+      <p class="count"><b>—</b> movies tracked via TMDB</p>
+    </a>
+
+    <a href="tv/index.html" id="tv" class="thing telly">
+      <div class="screen">
+        <h2>TV</h2>
+        <p>The shows eating everyone’s weekend.</p>
+      </div>
+      <p class="count"><b>—</b> shows tracked via TMDB</p>
+    </a>
+
+    <a href="music/index.html" id="music" class="thing record">
+      <div class="vinyl" aria-hidden="true"></div>
+      <h2>Music</h2>
+      <p>Songs climbing, and the ones refusing to leave.</p>
+      <p class="count"><b>—</b> chart entries via Spotify</p>
+    </a>
+  </div>
+</main>
+
+<footer class="scribble">numbers show up once the data is plugged in. pinky promise.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

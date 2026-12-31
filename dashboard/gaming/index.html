@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse — Gaming</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="gaming.css">
+</head>
+
+<body>
+
+<header class="masthead">
+    <a href="../index.html" class="logo">pulse!</a>
+
+    <nav>
+        <a href="../index.html" class="nav-link">Overview</a>
+        <a href="index.html" class="nav-link active">Games</a>
+        <a href="../movies/index.html" class="nav-link">Movies</a>
+        <a href="../tv/index.html" class="nav-link">TV</a>
+        <a href="../music/index.html" class="nav-link">Music</a>
+    </nav>
+</header>
+
+<main class="gaming-main">
+
+    <section class="gaming-intro">
+        <div>
+            <p class="eyebrow">PULSE / GAMING INTELLIGENCE</p>
+            <h1>The gaming universe.</h1>
+            <p class="subtitle">
+                What is everyone playing right now?
+            </p>
+        </div>
+
+        <div class="source-note">
+            DATA SOURCE: STEAM
+            <span id="last-updated">Loading...</span>
+        </div>
+    </section>
+
+    <section class="gaming-stats">
+
+        <article class="stat-card stat-blue">
+            <p>Games tracked</p>
+            <h2 id="total-games">—</h2>
+            <span>Games in our database</span>
+        </article>
+
+        <article class="stat-card stat-pink">
+            <p>Combined players</p>
+            <h2 id="total-players">—</h2>
+            <span>Across tracked games</span>
+        </article>
+
+        <article class="stat-card stat-yellow">
+            <p>Player-count leader</p>
+            <h2 id="top-game">—</h2>
+            <span id="top-game-players">Loading...</span>
+        </article>
+
+        <article class="stat-card stat-green">
+            <p>Historical observations</p>
+            <h2 id="total-snapshots">—</h2>
+            <span>Player-count records</span>
+        </article>
+
+    </section>
+
+    <section class="chart-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE LEADERBOARD</p>
+                <h2>Who's winning the player race?</h2>
+            </div>
+            <span class="chart-label">CURRENT PLAYERS</span>
+        </div>
+
+        <div class="chart-card">
+            <canvas id="topGamesChart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="chart-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">PLAYER ACTIVITY</p>
+                <h2>How are games moving?</h2>
+            </div>
+            <span class="chart-label">HISTORICAL DATA</span>
+        </div>
+
+        <div class="chart-card">
+            <canvas id="playerTrendChart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="chart-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE FULL PICTURE</p>
+                <h2>Every game, ranked.</h2>
+            </div>
+        </div>
+
+        <div class="table-card">
+            <div class="table-toolbar">
+                <input
+                    type="search"
+                    id="game-search"
+                    placeholder="Search games..."
+                >
+                <span id="game-count">Loading games...</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Game</th>
+                            <th>Players</th>
+                            <th>Last collected</th>
+                        </tr>
+                    </thead>
+                    <tbody id="games-table">
+                        <tr>
+                            <td colspan="4">Loading gaming data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="scribble">
+    pulse! — the internet never stops playing.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../config.js"></script>
+<script src="gaming.js"></script>
+
+</body>
+</html>
