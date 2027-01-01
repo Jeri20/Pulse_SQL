@@ -1,5 +1,7 @@
 # Pulse — Digital Entertainment Intelligence
 
+**[View the live dashboard](https://pulsesql-dashboard.vercel.app/)**
+
 **An automated data collection and analytics platform for Gaming, Movies, TV Shows, and Music.**
 
 Pulse is a data-driven analytics engineering project designed to bring fragmented digital entertainment data into one centralized analytical platform.
