@@ -259,7 +259,7 @@ Planned improvements include expanding game coverage, developing more advanced S
 
 **GitHub Repository:** https://github.com/Jeri20/Pulse_SQL
 
-**Live Dashboard:** [Add deployment URL]
+**Live Dashboard:** [https://pulsesql-dashboard.vercel.app/]
 
 **Database Platform:** https://supabase.com/
 
