@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse — TV</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="tv.css">
+</head>
+
+<body>
+
+<header class="masthead">
+    <a href="../index.html" class="logo">pulse!</a>
+
+    <nav>
+        <a href="../index.html" class="nav-link">Overview</a>
+        <a href="../gaming/index.html" class="nav-link">Games</a>
+        <a href="../movies/index.html" class="nav-link">Movies</a>
+        <a href="index.html" class="nav-link active">TV</a>
+        <a href="../music/index.html" class="nav-link">Music</a>
+    </nav>
+</header>
+
+<main class="tv-main">
+
+    <section class="tv-intro">
+        <div>
+            <p class="eyebrow">PULSE / TELEVISION INTELLIGENCE</p>
+            <h1>The television universe.</h1>
+            <p class="subtitle">
+                The shows people can't stop talking about.
+            </p>
+        </div>
+
+        <div class="source-note">
+            DATA SOURCE: TMDB
+            <span id="last-updated">Loading...</span>
+        </div>
+    </section>
+
+    <section class="tv-stats">
+
+        <article class="tv-stat blue">
+            <p>Shows tracked</p>
+            <h2 id="total-shows">—</h2>
+            <span>In our database</span>
+        </article>
+
+        <article class="tv-stat pink">
+            <p>Currently trending</p>
+            <h2 id="trending-shows">—</h2>
+            <span>Latest daily trend records</span>
+        </article>
+
+        <article class="tv-stat yellow">
+            <p>Average popularity</p>
+            <h2 id="average-popularity">—</h2>
+            <span>TMDB popularity score</span>
+        </article>
+
+        <article class="tv-stat green">
+            <p>Trend leader</p>
+            <h2 id="top-show">—</h2>
+            <span id="top-show-rank">Current leader</span>
+        </article>
+
+    </section>
+
+    <div id="tv-error" class="error-message" hidden></div>
+
+    <section class="tv-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE LEADERBOARD</p>
+                <h2>Shows making noise.</h2>
+            </div>
+            <span>TOP 10</span>
+        </div>
+
+        <div class="tv-chart">
+            <canvas id="tv-ranking-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="tv-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">HISTORICAL TRENDS</p>
+                <h2>Which shows keep rising?</h2>
+            </div>
+            <span>DAILY TREND RANK</span>
+        </div>
+
+        <div class="tv-chart">
+            <canvas id="tv-history-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="tv-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE FULL PICTURE</p>
+                <h2>Every show, ranked.</h2>
+            </div>
+        </div>
+
+        <div class="tv-table-card">
+
+            <div class="table-toolbar">
+                <input
+                    type="search"
+                    id="tv-search"
+                    placeholder="Search TV shows..."
+                >
+
+                <span id="tv-count">Loading shows...</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Show</th>
+                            <th>Popularity</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="tv-table">
+                        <tr>
+                            <td colspan="4">Loading shows...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="scribble">
+    pulse! — one more episode.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../config.js"></script>
+<script src="tv.js"></script>
+
+</body>
+</html>

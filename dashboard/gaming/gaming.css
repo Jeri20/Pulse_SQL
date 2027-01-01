@@ -215,3 +215,47 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+
+
+main>section:first-of-type{background:#2947d8;color:#fff;border:3px solid #17131f;border-radius:16px 16px 4px 4px;padding:32px}
+main>section:nth-of-type(2)>*{background:#cdd8ff;color:#17131f;border:3px solid #17131f;box-shadow:6px 6px 0 #2947d8}
+main th{background:#2947d8;color:#fff}
+main tbody tr:hover{background:#cdd8ff}
+.fx-card{border:3px solid #17131f!important;box-shadow:8px 8px 0 #2947d8!important}
+
+
+
+/* tilt and breathing room, to match Movies */
+.gaming-intro {
+    margin: 40px 0 44px;
+    rotate: -.6deg;
+}
+
+.gaming-stats {
+    gap: 24px;
+}
+
+.gaming-stats > * {
+    rotate: -1.5deg;
+    transition: rotate .2s;
+}
+
+.gaming-stats > :nth-child(even) {
+    background: #fff;
+    rotate: 1.5deg;
+}
+
+.gaming-stats > :hover {
+    rotate: 0deg;
+}
+
+/* makes the date readable on blue */
+.gaming-intro .source-note span {
+    color: #fff;
+}
+
+@media (max-width: 600px) {
+    .gaming-stats {
+        gap: 16px;
+    }
+}

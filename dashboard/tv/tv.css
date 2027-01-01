@@ -1,0 +1,212 @@
+
+/* =================================
+   PULSE TV DASHBOARD
+================================= */
+
+.tv-main {
+    width: min(1200px, 92%);
+    margin: 55px auto 80px;
+}
+
+.tv-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.tv-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1;
+    margin: 12px 0;
+}
+
+.tv-intro .subtitle {
+    font-size: 1.1rem;
+    max-width: 550px;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.source-note {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.tv-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.tv-stat {
+    padding: 22px;
+    border: 2px solid #222;
+    border-radius: 15px;
+    box-shadow: 4px 4px 0 #222;
+    min-width: 0;
+}
+
+.tv-stat p {
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.tv-stat h2 {
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+    overflow-wrap: anywhere;
+    margin: 0 0 10px;
+}
+
+.tv-stat span {
+    font-size: 0.8rem;
+}
+
+.blue { background: #b9d9ff; }
+.pink { background: #ffc4d8; }
+.yellow { background: #ffe59b; }
+.green { background: #c8edbd; }
+
+.tv-section {
+    margin: 50px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    margin: 5px 0;
+}
+
+.tv-chart,
+.tv-table-card {
+    background: #fffdf7;
+    border: 2px solid #222;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 5px 5px 0 #222;
+}
+
+.tv-chart {
+    height: 390px;
+    position: relative;
+}
+
+.table-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-toolbar input {
+    padding: 12px 15px;
+    border: 2px solid #222;
+    border-radius: 9px;
+    width: min(350px, 100%);
+    font: inherit;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.tv-table-card table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.tv-table-card th,
+.tv-table-card td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.tv-table-card th {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.tv-table-card td {
+    font-size: 0.9rem;
+}
+
+.tv-table-card tbody tr:hover {
+    background: #fff3d2;
+}
+
+.error-message {
+    background: #ffe1e1;
+    border: 2px solid #b52b2b;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 850px) {
+    .tv-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tv-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .source-note {
+        text-align: left;
+    }
+}
+
+@media (max-width: 520px) {
+    .tv-main {
+        margin-top: 30px;
+    }
+
+    .tv-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .tv-chart,
+    .tv-table-card {
+        padding: 14px;
+    }
+
+    .tv-chart {
+        height: 320px;
+    }
+
+    .table-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+
+.tv-intro{background:#ffd52e;border:3px solid #17131f;border-radius:30px;padding:32px;rotate:.6deg}
+.tv-stat{background:#fff0a8;border:3px solid #17131f;border-radius:24px;box-shadow:6px 6px 0 #ffd52e;rotate:-1.5deg}
+.tv-stat:nth-child(even){background:#fff;rotate:1.5deg}
+.tv-chart,.tv-table-card{border:3px solid #17131f;border-radius:26px;box-shadow:8px 8px 0 #ffd52e}
+.tv-table-card th{background:#ffd52e}
+.tv-table-card tbody tr:hover{background:#fff0a8}

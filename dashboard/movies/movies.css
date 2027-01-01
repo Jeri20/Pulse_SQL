@@ -1,0 +1,212 @@
+
+/* =================================
+   PULSE MOVIES DASHBOARD
+================================= */
+
+.movies-main {
+    width: min(1200px, 92%);
+    margin: 55px auto 80px;
+}
+
+.movies-intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.movies-intro h1 {
+    font-size: clamp(2.8rem, 6vw, 5rem);
+    line-height: 1;
+    margin: 12px 0;
+}
+
+.movies-intro .subtitle {
+    font-size: 1.1rem;
+    max-width: 550px;
+}
+
+.eyebrow {
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.source-note {
+    font-size: 0.75rem;
+    font-weight: 800;
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.movies-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 45px;
+}
+
+.movie-stat {
+    padding: 22px;
+    border: 2px solid #222;
+    border-radius: 15px;
+    box-shadow: 4px 4px 0 #222;
+    min-width: 0;
+}
+
+.movie-stat p {
+    font-weight: 700;
+    margin: 0 0 15px;
+}
+
+.movie-stat h2 {
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+    overflow-wrap: anywhere;
+    margin: 0 0 10px;
+}
+
+.movie-stat span {
+    font-size: 0.8rem;
+}
+
+.blue { background: #b9d9ff; }
+.pink { background: #ffc4d8; }
+.yellow { background: #ffe59b; }
+.green { background: #c8edbd; }
+
+.movie-section {
+    margin: 50px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    margin: 5px 0;
+}
+
+.movie-chart,
+.movie-table-card {
+    background: #fffdf7;
+    border: 2px solid #222;
+    border-radius: 16px;
+    padding: 25px;
+    box-shadow: 5px 5px 0 #222;
+}
+
+.movie-chart {
+    height: 390px;
+    position: relative;
+}
+
+.table-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.table-toolbar input {
+    padding: 12px 15px;
+    border: 2px solid #222;
+    border-radius: 9px;
+    width: min(350px, 100%);
+    font: inherit;
+}
+
+.table-scroll {
+    overflow-x: auto;
+}
+
+.movie-table-card table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+.movie-table-card th,
+.movie-table-card td {
+    padding: 15px 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.movie-table-card th {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.movie-table-card td {
+    font-size: 0.9rem;
+}
+
+.movie-table-card tbody tr:hover {
+    background: #fff3d2;
+}
+
+.error-message {
+    background: #ffe1e1;
+    border: 2px solid #b52b2b;
+    border-radius: 10px;
+    padding: 15px;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 850px) {
+    .movies-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .movies-intro {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .source-note {
+        text-align: left;
+    }
+}
+
+@media (max-width: 520px) {
+    .movies-main {
+        margin-top: 30px;
+    }
+
+    .movies-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .movie-chart,
+    .movie-table-card {
+        padding: 14px;
+    }
+
+    .movie-chart {
+        height: 320px;
+    }
+
+    .table-toolbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
+
+
+
+.movies-intro{background:#ff5da2;border:3px solid #17131f;border-radius:6px;padding:32px;rotate:-.6deg}
+.movie-stat{background:#ffd3e6;border:3px solid #17131f;box-shadow:6px 6px 0 #ff5da2;rotate:-1.5deg}
+.movie-stat:nth-child(even){background:#fff;rotate:1.5deg}
+.movie-chart,.movie-table-card{border:3px solid #17131f;box-shadow:8px 8px 0 #ff5da2}
+.movie-table-card th{background:#ff5da2}
+.movie-table-card tbody tr:hover{background:#ffd3e6}

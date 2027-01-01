@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse — Movies</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="movies.css">
+</head>
+
+<body>
+
+<header class="masthead">
+    <a href="../index.html" class="logo">pulse!</a>
+
+    <nav>
+        <a href="../index.html" class="nav-link">Overview</a>
+        <a href="../gaming/index.html" class="nav-link">Games</a>
+        <a href="index.html" class="nav-link active">Movies</a>
+        <a href="../tv/index.html" class="nav-link">TV</a>
+        <a href="../music/index.html" class="nav-link">Music</a>
+    </nav>
+</header>
+
+<main class="movies-main">
+
+    <section class="movies-intro">
+        <div>
+            <p class="eyebrow">PULSE / MOVIE INTELLIGENCE</p>
+            <h1>The movie universe.</h1>
+            <p class="subtitle">
+                The movies gaining attention around the world.
+            </p>
+        </div>
+
+        <div class="source-note">
+            DATA SOURCE: TMDB
+            <span id="last-updated">Loading...</span>
+        </div>
+    </section>
+
+    <section class="movies-stats">
+
+        <article class="movie-stat blue">
+            <p>Movies tracked</p>
+            <h2 id="total-movies">—</h2>
+            <span>In our database</span>
+        </article>
+
+        <article class="movie-stat pink">
+            <p>Currently trending</p>
+            <h2 id="trending-movies">—</h2>
+            <span>Latest daily trend records</span>
+        </article>
+
+        <article class="movie-stat yellow">
+            <p>Average popularity</p>
+            <h2 id="average-popularity">—</h2>
+            <span>TMDB popularity score</span>
+        </article>
+
+        <article class="movie-stat green">
+            <p>Trend leader</p>
+            <h2 id="top-movie">—</h2>
+            <span id="top-movie-rank">Current leader</span>
+        </article>
+
+    </section>
+
+    <div id="movie-error" class="error-message" hidden></div>
+
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE LEADERBOARD</p>
+                <h2>Movies making noise.</h2>
+            </div>
+            <span>TOP 10</span>
+        </div>
+
+        <div class="movie-chart">
+            <canvas id="movies-ranking-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">HISTORICAL TRENDS</p>
+                <h2>Who's staying popular?</h2>
+            </div>
+            <span>DAILY TREND RANK</span>
+        </div>
+
+        <div class="movie-chart">
+            <canvas id="movies-history-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="movie-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE FULL PICTURE</p>
+                <h2>Every movie, ranked.</h2>
+            </div>
+        </div>
+
+        <div class="movie-table-card">
+
+            <div class="table-toolbar">
+                <input
+                    type="search"
+                    id="movie-search"
+                    placeholder="Search movies..."
+                >
+
+                <span id="movie-count">Loading movies...</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Movie</th>
+                            <th>Popularity</th>
+                            <th>Rating</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="movies-table">
+                        <tr>
+                            <td colspan="4">Loading movies...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="scribble">
+    pulse! — stories everyone is watching.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../config.js"></script>
+<script src="movies.js"></script>
+
+</body>
+</html>

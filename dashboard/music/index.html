@@ -1,0 +1,166 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pulse — Music</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Gochi+Hand&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="music.css">
+</head>
+
+<body>
+
+<header class="masthead">
+    <a href="../index.html" class="logo">pulse!</a>
+
+    <nav>
+        <a href="../index.html" class="nav-link">Overview</a>
+        <a href="../gaming/index.html" class="nav-link">Games</a>
+        <a href="../movies/index.html" class="nav-link">Movies</a>
+        <a href="../tv/index.html" class="nav-link">TV</a>
+        <a href="index.html" class="nav-link active">Music</a>
+    </nav>
+</header>
+
+<main class="music-main">
+
+    <section class="music-intro">
+        <div>
+            <p class="eyebrow">PULSE / MUSIC INTELLIGENCE</p>
+            <h1>The sound of now.</h1>
+            <p class="subtitle">
+                The songs and artists taking over the global charts.
+            </p>
+        </div>
+
+        <div class="source-note">
+            DATA SOURCE: SPOTIFY
+            <span id="last-updated">Loading...</span>
+        </div>
+    </section>
+
+    <section class="music-stats">
+
+        <article class="music-stat blue">
+            <p>Tracks tracked</p>
+            <h2 id="total-tracks">—</h2>
+            <span>Spotify catalog</span>
+        </article>
+
+        <article class="music-stat pink">
+            <p>Latest chart entries</p>
+            <h2 id="chart-entries">—</h2>
+            <span>Global chart records</span>
+        </article>
+
+        <article class="music-stat yellow">
+            <p>Artists on chart</p>
+            <h2 id="chart-artists">—</h2>
+            <span>Unique artists</span>
+        </article>
+
+        <article class="music-stat green">
+            <p>Number one track</p>
+            <h2 id="top-track">—</h2>
+            <span id="top-track-artist">Current chart leader</span>
+        </article>
+
+    </section>
+
+    <div id="music-error" class="error-message" hidden></div>
+
+    <section class="music-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">GLOBAL CHART</p>
+                <h2>What's on repeat?</h2>
+            </div>
+            <span>TOP 10</span>
+        </div>
+
+        <div class="music-chart">
+            <canvas id="music-ranking-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="music-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">CHART HISTORY</p>
+                <h2>Who's holding their position?</h2>
+            </div>
+            <span>WEEKLY RANK</span>
+        </div>
+
+        <div class="music-chart">
+            <canvas id="music-history-chart"></canvas>
+        </div>
+
+    </section>
+
+    <section class="music-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE FULL CHART</p>
+                <h2>Every track, ranked.</h2>
+            </div>
+        </div>
+
+        <div class="music-table-card">
+
+            <div class="table-toolbar">
+                <input
+                    type="search"
+                    id="music-search"
+                    placeholder="Search tracks or artists..."
+                >
+
+                <span id="music-count">Loading tracks...</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Track</th>
+                            <th>Artist</th>
+                            <th>Previous rank</th>
+                            <th>Movement</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="music-table">
+                        <tr>
+                            <td colspan="5">Loading music data...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer class="scribble">
+    pulse! — the world has a soundtrack.
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="../config.js"></script>
+<script src="music.js"></script>
+
+</body>
+</html>
