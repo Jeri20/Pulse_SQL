@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,6 +28,7 @@
 
 <main class="tv-main">
 
+    <!-- INTRO -->
     <section class="tv-intro">
         <div>
             <p class="eyebrow">PULSE / TELEVISION INTELLIGENCE</p>
@@ -44,6 +44,7 @@
         </div>
     </section>
 
+    <!-- STAT CARDS -->
     <section class="tv-stats">
 
         <article class="tv-stat blue">
@@ -74,6 +75,54 @@
 
     <div id="tv-error" class="error-message" hidden></div>
 
+    <!-- FEATURED SHOW -->
+    <section class="featured-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE CURRENT #1</p>
+                <h2>Right at the top.</h2>
+            </div>
+            <span id="featured-updated">LIVE FROM PULSE DATA</span>
+        </div>
+
+        <div class="featured-card">
+
+            <div class="featured-art-wrap">
+                <img id="featured-image" src="" alt="Current number one artwork" loading="lazy">
+                <span class="featured-rank">#01</span>
+            </div>
+
+            <div class="featured-copy">
+                <p class="eyebrow" id="featured-kicker">TRENDING NOW</p>
+
+                <h2 id="featured-title">Loading the leader...</h2>
+
+                <p id="featured-subtitle">
+                    Artwork and ranking update when new data arrives.
+                </p>
+
+                <div class="featured-meta">
+                    <span id="featured-metric">—</span>
+                    <span id="featured-date">—</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- TOP FIVE -->
+        <div class="gallery-heading">
+            <p class="eyebrow">THE TOP FIVE</p>
+            <span>THE CURRENT FRONT-RUNNERS</span>
+        </div>
+
+        <div class="top-gallery" id="top-gallery">
+            <p class="gallery-loading">Collecting the current top five...</p>
+        </div>
+
+    </section>
+
+    <!-- TOP 10 -->
     <section class="tv-section">
 
         <div class="section-heading">
@@ -90,6 +139,7 @@
 
     </section>
 
+    <!-- HISTORY -->
     <section class="tv-section">
 
         <div class="section-heading">
@@ -106,6 +156,84 @@
 
     </section>
 
+    <!-- DEEP ANALYSIS -->
+    <section class="analytics-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">DEEP ANALYSIS</p>
+                <h2>Look a little closer.</h2>
+            </div>
+            <span>DATA EXPLORATION</span>
+        </div>
+
+        <div class="analytics-grid">
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">GENRE MIX</p>
+                    <h3>What kind of stories?</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-one"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">RATING DISTRIBUTION</p>
+                    <h3>How are titles rated?</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-two"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">POPULARITY & RATING</p>
+                    <h3>Does popularity mean high ratings?</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-three"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">RELEASE YEAR</p>
+                    <h3>When did these shows begin?</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-four"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">AUDIENCE VOTES</p>
+                    <h3>Which shows have most votes?</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-five"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">COLLECTION HISTORY</p>
+                    <h3>Daily vs weekly snapshots.</h3>
+                </div>
+                <div class="analysis-canvas">
+                    <canvas id="analysis-six"></canvas>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- DATA TABLE -->
     <section class="tv-section">
 
         <div class="section-heading">
@@ -128,13 +256,14 @@
             </div>
 
             <div class="table-scroll">
+
                 <table>
                     <thead>
                         <tr>
-                            <th>Rank</th>
+                            <th>Trend Rank</th>
                             <th>Show</th>
-                            <th>Popularity</th>
-                            <th>Rating</th>
+                            <th>TMDB Popularity Score</th>
+                            <th>Rating / 10</th>
                         </tr>
                     </thead>
 
@@ -144,6 +273,7 @@
                         </tr>
                     </tbody>
                 </table>
+
             </div>
 
         </div>

@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -29,6 +28,7 @@
 
 <main class="music-main">
 
+    <!-- INTRO -->
     <section class="music-intro">
         <div>
             <p class="eyebrow">PULSE / MUSIC INTELLIGENCE</p>
@@ -39,29 +39,30 @@
         </div>
 
         <div class="source-note">
-            DATA SOURCE: SPOTIFY
+            DATA SOURCE: SPOTIFY GLOBAL CHART
             <span id="last-updated">Loading...</span>
         </div>
     </section>
 
+    <!-- STAT CARDS -->
     <section class="music-stats">
 
         <article class="music-stat blue">
             <p>Tracks tracked</p>
             <h2 id="total-tracks">—</h2>
-            <span>Spotify catalog</span>
+            <span>Unique tracks in chart history</span>
         </article>
 
         <article class="music-stat pink">
             <p>Latest chart entries</p>
             <h2 id="chart-entries">—</h2>
-            <span>Global chart records</span>
+            <span>Tracks in the latest chart</span>
         </article>
 
         <article class="music-stat yellow">
             <p>Artists on chart</p>
             <h2 id="chart-artists">—</h2>
-            <span>Unique artists</span>
+            <span>Unique artists in latest chart</span>
         </article>
 
         <article class="music-stat green">
@@ -74,6 +75,67 @@
 
     <div id="music-error" class="error-message" hidden></div>
 
+    <!-- FEATURED TRACK -->
+    <section class="featured-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE CURRENT #1</p>
+                <h2>Right at the top.</h2>
+            </div>
+
+            <span id="featured-updated">LATEST CHART DATA</span>
+        </div>
+
+        <div class="featured-card">
+
+            <div class="featured-art-wrap">
+                <img
+                    id="featured-image"
+                    src=""
+                    alt="Number one track artwork"
+                    loading="lazy"
+                >
+
+                <span class="featured-rank">#01</span>
+            </div>
+
+            <div class="featured-copy">
+
+                <p class="eyebrow" id="featured-kicker">
+                    GLOBAL CHART LEADER
+                </p>
+
+                <h2 id="featured-title">Loading the leader...</h2>
+
+                <p id="featured-subtitle">
+                    Finding the latest number one track.
+                </p>
+
+                <div class="featured-meta">
+                    <span id="featured-metric">—</span>
+                    <span id="featured-date">—</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TOP FIVE -->
+        <div class="gallery-heading">
+            <p class="eyebrow">THE TOP FIVE</p>
+            <span>THE CURRENT FRONT-RUNNERS</span>
+        </div>
+
+        <div class="top-gallery" id="top-gallery">
+            <p class="gallery-loading">
+                Collecting the current top five...
+            </p>
+        </div>
+
+    </section>
+
+    <!-- TOP TEN -->
     <section class="music-section">
 
         <div class="section-heading">
@@ -81,6 +143,7 @@
                 <p class="eyebrow">GLOBAL CHART</p>
                 <h2>What's on repeat?</h2>
             </div>
+
             <span>TOP 10</span>
         </div>
 
@@ -90,6 +153,7 @@
 
     </section>
 
+    <!-- CHART HISTORY -->
     <section class="music-section">
 
         <div class="section-heading">
@@ -97,6 +161,7 @@
                 <p class="eyebrow">CHART HISTORY</p>
                 <h2>Who's holding their position?</h2>
             </div>
+
             <span>WEEKLY RANK</span>
         </div>
 
@@ -106,6 +171,91 @@
 
     </section>
 
+    <!-- DEEP ANALYSIS -->
+    <section class="analytics-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">DEEP ANALYSIS</p>
+                <h2>Look a little closer.</h2>
+            </div>
+
+            <span>DATA EXPLORATION</span>
+        </div>
+
+        <div class="analytics-grid">
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">ARTIST PRESENCE</p>
+                    <h3>Who owns the chart?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-one"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">CHART MOVEMENT</p>
+                    <h3>Who's climbing and falling?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-two"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">CHART LONGEVITY</p>
+                    <h3>Which songs stay?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-three"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">NEW VS RETURNING</p>
+                    <h3>How much does the chart change?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-four"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">RANK DISTRIBUTION</p>
+                    <h3>Where do songs land?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-five"></canvas>
+                </div>
+            </article>
+
+            <article class="analysis-card">
+                <div class="analysis-title">
+                    <p class="eyebrow">AVERAGE CHART POSITION</p>
+                    <h3>How is the overall chart shifting?</h3>
+                </div>
+
+                <div class="analysis-canvas">
+                    <canvas id="analysis-six"></canvas>
+                </div>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- FULL CHART TABLE -->
     <section class="music-section">
 
         <div class="section-heading">
@@ -118,6 +268,7 @@
         <div class="music-table-card">
 
             <div class="table-toolbar">
+
                 <input
                     type="search"
                     id="music-search"
@@ -125,10 +276,13 @@
                 >
 
                 <span id="music-count">Loading tracks...</span>
+
             </div>
 
             <div class="table-scroll">
+
                 <table>
+
                     <thead>
                         <tr>
                             <th>Rank</th>
@@ -144,7 +298,9 @@
                             <td colspan="5">Loading music data...</td>
                         </tr>
                     </tbody>
+
                 </table>
+
             </div>
 
         </div>

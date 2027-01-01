@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -44,6 +43,8 @@
         </div>
     </section>
 
+    <!-- KPI CARDS -->
+
     <section class="movies-stats">
 
         <article class="movie-stat blue">
@@ -74,37 +75,182 @@
 
     <div id="movie-error" class="error-message" hidden></div>
 
-    <section class="movie-section">
+    <!-- FEATURED MOVIE -->
+
+    <section class="featured-movie-section">
 
         <div class="section-heading">
             <div>
-                <p class="eyebrow">THE LEADERBOARD</p>
-                <h2>Movies making noise.</h2>
+                <p class="eyebrow">THE NUMBER ONE SPOT</p>
+                <h2>Taking centre stage.</h2>
             </div>
-            <span>TOP 10</span>
+            <span>FEATURED MOVIE</span>
         </div>
 
-        <div class="movie-chart">
-            <canvas id="movies-ranking-chart"></canvas>
+        <article class="featured-movie">
+
+            <div class="featured-poster-wrap">
+                <img id="featured-image"
+                     src=""
+                     alt="Featured movie poster"
+                     loading="lazy">
+
+                <div class="featured-rank">#1 TRENDING</div>
+            </div>
+
+            <div class="featured-details">
+                <p class="eyebrow">THE CURRENT TREND LEADER</p>
+
+                <h2 id="featured-title">Loading movie...</h2>
+
+                <p id="featured-overview">
+                    Finding the latest movie trend data.
+                </p>
+
+                <div class="featured-facts">
+                    <div>
+                        <span>TMDB TREND RANK</span>
+                        <strong id="featured-rank">—</strong>
+                    </div>
+
+                    <div>
+                        <span>POPULARITY</span>
+                        <strong id="featured-popularity">—</strong>
+                    </div>
+
+                    <div>
+                        <span>RATING</span>
+                        <strong id="featured-rating">—</strong>
+                    </div>
+
+                    <div>
+                        <span>RELEASE DATE</span>
+                        <strong id="featured-release">—</strong>
+                    </div>
+                </div>
+
+                <p class="featured-note" id="featured-note">
+                    Based on the latest available daily TMDB trend snapshot.
+                </p>
+            </div>
+
+        </article>
+
+    </section>
+
+    <!-- TOP FIVE MOVIES -->
+
+    <section class="top-movies-section">
+
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">THE CURRENT FAVOURITES</p>
+                <h2>Five films in the spotlight.</h2>
+            </div>
+            <span>TOP 5</span>
+        </div>
+
+        <div class="top-movies-gallery" id="top-movies-gallery">
+            <p>Loading movie artwork...</p>
         </div>
 
     </section>
 
-    <section class="movie-section">
+    <!-- CHART 1 + CHART 2 -->
 
-        <div class="section-heading">
-            <div>
-                <p class="eyebrow">HISTORICAL TRENDS</p>
-                <h2>Who's staying popular?</h2>
+    <section class="movie-analysis-grid">
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">THE LEADERBOARD</p>
+                    <h2>Movies making noise.</h2>
+                </div>
+                <span>TOP 10</span>
             </div>
-            <span>DAILY TREND RANK</span>
-        </div>
 
-        <div class="movie-chart">
-            <canvas id="movies-history-chart"></canvas>
-        </div>
+            <div class="movie-chart">
+                <canvas id="movies-ranking-chart"></canvas>
+            </div>
+        </article>
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">HISTORICAL TRENDS</p>
+                    <h2>Who's staying popular?</h2>
+                </div>
+                <span>DAILY RANK</span>
+            </div>
+
+            <div class="movie-chart">
+                <canvas id="movies-history-chart"></canvas>
+            </div>
+        </article>
+
+        <!-- CHART 3 + CHART 4 -->
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">POPULARITY VS RATINGS</p>
+                    <h2>Popular and well-rated?</h2>
+                </div>
+                <span>ALL MOVIES</span>
+            </div>
+
+            <div class="movie-chart">
+                <canvas id="movies-rating-scatter"></canvas>
+            </div>
+        </article>
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">AUDIENCE RATINGS</p>
+                    <h2>How are films rated?</h2>
+                </div>
+                <span>RATING DISTRIBUTION</span>
+            </div>
+
+            <div class="movie-chart">
+                <canvas id="movies-rating-chart"></canvas>
+            </div>
+        </article>
+
+        <!-- CHART 5 + CHART 6 -->
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">RELEASE TIMELINE</p>
+                    <h2>When did these movies arrive?</h2>
+                </div>
+                <span>RELEASE YEARS</span>
+            </div>
+
+            <div class="movie-chart">
+                <canvas id="movies-year-chart"></canvas>
+            </div>
+        </article>
+
+        <article class="movie-chart-card">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">TREND ACTIVITY</p>
+                    <h2>How active are the charts?</h2>
+                </div>
+                <span>DAILY SNAPSHOTS</span>
+            </div>
+
+            <div class="movie-chart">
+                <canvas id="movies-activity-chart"></canvas>
+            </div>
+        </article>
 
     </section>
+
+    <!-- MOVIE TABLE -->
 
     <section class="movie-section">
 
@@ -113,6 +259,7 @@
                 <p class="eyebrow">THE FULL PICTURE</p>
                 <h2>Every movie, ranked.</h2>
             </div>
+            <span>DATABASE</span>
         </div>
 
         <div class="movie-table-card">
@@ -130,17 +277,18 @@
             <div class="table-scroll">
                 <table>
                     <thead>
-                        <tr>
-                            <th>Rank</th>
-                            <th>Movie</th>
-                            <th>Popularity</th>
-                            <th>Rating</th>
-                        </tr>
-                    </thead>
+    <tr>
+        <th>Rank</th>
+        <th>Movie</th>
+        <th>Popularity</th>
+        <th>Rating</th>
+        <th>Release date</th>
+    </tr>
+</thead>
 
                     <tbody id="movies-table">
                         <tr>
-                            <td colspan="4">Loading movies...</td>
+                            <td colspan="5">Loading movies...</td>
                         </tr>
                     </tbody>
                 </table>
