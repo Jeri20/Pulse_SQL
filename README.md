@@ -8,6 +8,24 @@ Rather than relying on manually downloaded datasets, Pulse uses automated Python
 
 The focus of the project is building a complete data workflow — from API extraction and database architecture to historical data modelling and visualization.
 
+
+### Collection schedule
+
+| Data | Runs | Time (IST) | Cron (UTC) |
+|---|---|---|---|
+| Steam games | Every 30 minutes | All day | `*/30 * * * *` |
+| Movies | Daily | 12:00 AM | `30 18 * * *` |
+| TV shows | Daily | 12:15 AM | `45 18 * * *` |
+| Music | Weekly | Tuesday 12:30 AM | `0 19 * * 1` |
+
+Times are scheduled times; GitHub Actions may start runs late.
+Each workflow can also be started manually from the Actions tab.
+Workflow files: [.github/workflows](.github/workflows)
+
+### SQL
+
+Schema, data checks and analysis queries are in [sql](sql).
+
 ---
 
 ## 1. What I Built
